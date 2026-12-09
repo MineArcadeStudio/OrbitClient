@@ -5,6 +5,32 @@ onto the GitHub release page (and the Discord announcement), so write it for pla
 will notice, then what was fixed, with the Minecraft versions it affects. A release without a
 section here does not build.
 
+## v1.1.12
+
+**Party Chat: voice calls with your Orbit friends on any server, Ask to join, and fixes for Minecraft 26.x.**
+
+Everything from the 1.1.12 betas, now for everyone. Party Chat is still marked Beta and works on Windows for now.
+
+- **Party Chat.** Call a friend from the Friends screen (or from Orbit Launcher) and talk wherever you both are,
+  even on different servers or in singleplayer. Up to 8 people per call. The Party Chat HUD shows who's in the
+  call and who's talking; answer with Y, decline with N. It's voice activated by default (Push to Talk is in the
+  mod's settings), incoming calls play a ringtone, and voice is encrypted. Blocked players can't call you.
+- **Calls move between the launcher and the game.** A call started in Orbit Launcher keeps going while Minecraft
+  loads; press Y or use MOVE CALL HERE in Friends to bring it into the game.
+- **Microphone, Speakers and Noise Suppression** in the Party Chat mod's settings. Noise Suppression uses
+  RNNoise, an AI denoiser built into Orbit Client: on High it removes about 27 dB of background noise between
+  words (fans, typing, hum), and Low lets a little through. It needs no download.
+- **GIFs and group calls** from Orbit Launcher show up in game too (G-rated GIFs only).
+- **Your server stays private.** Friends only see well-known public servers like Hypixel by name; any other
+  server shows as "Playing on a server" and its address is never sent to friends.
+- **Ask to join.** For a friend on a server that isn't shown, Friends has ASK TO JOIN instead of JOIN. They pick
+  LET IN or NOT NOW, and if they let you in, JOIN appears for 15 minutes without the address ever being shown.
+- Fixed: switching accounts from the title screen didn't work on Minecraft 26.1 to 26.3 (on 26.2 and 26.3
+  your Minecraft friends list moves to the new account too).
+- Fixed: freelook (and every Orbit key you hold) let go after a moment with mods such as Ixeris, part of
+  Fabulously Optimized.
+- Orbit Launcher's Discord status follows where you are in the game. Minecraft 1.15 to 26.3.
+
 ## v1.1.12-beta.6
 
 **Beta: much stronger noise suppression in Party Chat.**
