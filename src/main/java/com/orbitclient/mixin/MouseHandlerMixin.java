@@ -14,4 +14,12 @@ public class MouseHandlerMixin {
 	private void orbit$scrollZoom(long window, double horizontal, double vertical, CallbackInfo ci) {
 		if (ZoomModule.onScroll(vertical)) ci.cancel();
 	}
+
+	//? if >=26.4 {
+	/*// 26.4 no longer tells which mouse buttons are held: Orbit follows the button events itself.
+	@Inject(method = "onButton", at = @At("HEAD"))
+	private void orbit$trackButton(long window, net.minecraft.client.input.MouseButtonInfo info, int action, CallbackInfo ci) {
+		com.orbitclient.util.InputUtil.onMouseButton(info.button(), action != 0);
+	}
+	*///?}
 }

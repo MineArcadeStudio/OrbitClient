@@ -335,6 +335,7 @@ public class MenuScreenshotTest implements FabricClientGameTest {
 				var chat = (com.orbitclient.mixin.ChatComponentAccessor) mc.gui.getChat();
 				System.out.println("[NEWMODS] newest chat: " + chat.orbit$allMessages().getFirst().content().getString()
 					+ " | glint texture: " + mc.getTextureManager().getTexture(net.minecraft.resources.Identifier.withDefaultNamespace("textures/misc/enchanted_glint_item.png")).getClass().getSimpleName()
+					//? if <26.4
 					+ " | hurt tint: " + Integer.toHexString(((com.orbitclient.mixin.OverlayTextureAccessor) mc.gameRenderer.overlayTexture()).orbit$texture().getPixels().getPixel(0, 0))
 					+ " | mods: " + ModuleManager.all().size());
 			});

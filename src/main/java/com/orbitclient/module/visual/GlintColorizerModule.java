@@ -9,6 +9,7 @@ import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.textures.AddressMode;
 import com.mojang.blaze3d.textures.FilterMode;
 import net.minecraft.client.Minecraft;
+//? if <26.4
 import net.minecraft.client.renderer.texture.DynamicTexture;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.ItemStack;
@@ -37,12 +38,20 @@ public class GlintColorizerModule extends Module {
 	private final int[][] source = new int[GLINTS.length][];
 
 	/** A tinted glint; it scrolls across items, so it must repeat and be smooth. */
+	//? if >=26.4 {
+	/*private static final class GlintTexture extends com.orbitclient.util.SmoothTexture {
+		GlintTexture(NativeImage image) {
+			super("glint", image, RenderSystem.getSamplerCache().getRepeat(FilterMode.LINEAR));
+		}
+	}
+	*///?} else {
 	private static final class GlintTexture extends DynamicTexture {
 		GlintTexture(NativeImage image) {
 			super(() -> "Orbit glint", image);
 			sampler = RenderSystem.getDevice().createSampler(AddressMode.REPEAT, AddressMode.REPEAT, FilterMode.LINEAR, FilterMode.LINEAR, 1, OptionalDouble.empty());
 		}
 	}
+	//?}
 
 	public GlintColorizerModule() {
 		super("Glint Colorizer", "Changes the color of the enchantment glint.", Category.MECHANIC);

@@ -48,7 +48,9 @@ public final class SessionSwap {
 		CompletableFuture<Void> done = new CompletableFuture<>();
 		CompletableFuture.runAsync(() -> {
 			User user = new User(name, uuid, accessToken, Optional.empty(), Optional.empty());
-			//? if >=26.3 {
+			//? if >=26.4 {
+			/*MinecraftServicesDiscoveryService auth = MinecraftServicesDiscoveryService.create(mc.getProxy(), true, net.minecraft.SharedConstants.getCurrentVersion().id());
+			*///?} else if >=26.3 {
 			/*MinecraftServicesDiscoveryService auth = MinecraftServicesDiscoveryService.create(mc.getProxy(), true);
 			*///?} else
 			YggdrasilAuthenticationService auth = new YggdrasilAuthenticationService(mc.getProxy());

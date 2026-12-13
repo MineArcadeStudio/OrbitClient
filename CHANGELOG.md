@@ -5,6 +5,16 @@ onto the GitHub release page (and the Discord announcement), so write it for pla
 will notice, then what was fixed, with the Minecraft versions it affects. A release without a
 section here does not build.
 
+## v1.1.13
+
+**Orbit Client for Minecraft 26.4.**
+
+- **Minecraft 26.4 is supported:** the whole client, from the menu and wardrobe to every HUD mod, cosmetics and
+  Party Chat, now has a jar for 26.4. Orbit Launcher picks it for 26.4 instances by itself. Needs Fabric API.
+- On 26.4, waypoints tell a server's worlds apart by their spawn point only, because 26.4 no longer sends the
+  world's seed to players. Worlds you've already linked keep their waypoints.
+- Every version from 1.15 to 26.3 works as before.
+
 ## v1.1.12
 
 **Party Chat: voice calls with your Orbit friends on any server, Ask to join, and fixes for Minecraft 26.x.**
